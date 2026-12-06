@@ -1,0 +1,22 @@
+{
+  "name": "@miura/schema",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@sandblaster/core": "link:@sandblaster/core",
+    "@schema-pop/schema": "link:@schema-pop/schema",
+    "arktype": "2.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "~6.0.0"
+  }
+}

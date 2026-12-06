@@ -1,0 +1,20 @@
+  if (gid.x != 0u) { return; }
+  rigid.prevOmegaX = rigid.omegaX;
+  rigid.prevOmegaY = rigid.omegaY;
+  rigid.prevOmegaZ = rigid.omegaZ;
+  atomicStore(&rigid.massSum, 0u);
+  atomicStore(&rigid.mx, 0u);
+  atomicStore(&rigid.my, 0u);
+  atomicStore(&rigid.mz, 0u);
+  atomicStore(&rigid.vx, 0u);
+  atomicStore(&rigid.vy, 0u);
+  atomicStore(&rigid.vz, 0u);
+  atomicStore(&rigid.lx, 0u);
+  atomicStore(&rigid.ly, 0u);
+  atomicStore(&rigid.lz, 0u);
+  atomicStore(&rigid.ixx, 0u);
+  atomicStore(&rigid.iyy, 0u);
+  atomicStore(&rigid.izz, 0u);
+  atomicStore(&rigid.ixy, 0u);
+  atomicStore(&rigid.ixz, 0u);
+  atomicStore(&rigid.iyz, 0u);

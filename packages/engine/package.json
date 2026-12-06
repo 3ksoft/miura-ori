@@ -1,0 +1,22 @@
+{
+  "name": "@miura/engine",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "scripts": {
+    "artifact:build": "bun run ./scripts/build-artifact.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun run ./scripts/test.ts"
+  },
+  "dependencies": {
+    "@sandblaster/core": "link:@sandblaster/core",
+    "@miura/schema": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@webgpu/types": "^0.1.71",
+    "typescript": "~6.0.0",
+    "webgpu": "0.4.0"
+  }
+}
